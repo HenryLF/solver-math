@@ -1,0 +1,19 @@
+{
+  "name": "solver-math",
+  "version": "0.1.0",
+  "description": "Exact math core shared by the equation and inequation solvers: fractions, linear expressions, parsing, operations, formatting and drawing tokens.",
+  "type": "module",
+  "private": true,
+  "exports": {
+    "./*": "./src/*.ts"
+  },
+  "scripts": {
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  }
+}
